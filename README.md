@@ -4,8 +4,18 @@ A responsive, one-page developer portfolio built with React, TypeScript and Vite
 
 ## Included
 
-- Responsive portfolio page with mobile navigation
-- Experience, selected projects, skills and contact sections
+- Checkout simulator: four payment failures (duplicate charge, forged webhook, out-of-order events, offline merchant), each with a safeguard to switch off
+- BankTech demo: a small double-entry ledger with transfers, holds and reversals
+- The Study Shack demo: an attendance register that updates a student's phone
+- Skills that can be searched and filtered by where they were used
+- Command-line version of the resume, and quick actions on Ctrl K / ⌘ K
+- Experience, education, projects and contact sections, responsive down to small phones
+- Keyboard support and reduced-motion support throughout
+
+All text and demo scenarios live in `src/data.ts`; each interactive part is one file in `src/components/`. The demos use sample data and run entirely in the browser.
+
+Also included:
+
 - GitHub and LinkedIn links
 - Downloadable resume (`public/Ayushmaan_Manhas_Resume.docx`)
 - SEO and social-preview metadata
