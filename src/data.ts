@@ -1,9 +1,9 @@
 export const EMAIL = 'ayush0183ayush0183@gmail.com';
-export const PHONE = '+918968603842';
-export const PHONE_LABEL = '+91 89686 03842';
+export const PHONE = '+918968608342';
+export const PHONE_LABEL = '+91 89686 08342';
 export const GITHUB = 'https://github.com/ayushmaan-manhas';
 export const LINKEDIN = 'https://www.linkedin.com/in/ayushmaan-manhas-327681259/';
-export const RESUME = '/Ayushmaan_Manhas_Resume.docx';
+export const RESUME = '/Ayushmaan_Manhas_Resume.pdf';
 export const BANKTECH_REPO = `${GITHUB}/Banking-Platform`;
 export const SHACK_REPO = `${GITHUB}/Academic-Management-Portal`;
 
@@ -244,10 +244,11 @@ export const skillGroups: { title: string; items: [name: string, used: Place[]][
     ],
   },
   {
-    title: 'Data',
+    title: 'Data and analysis',
     items: [
       ['MySQL', ['work', 'banktech']], ['MariaDB', []], ['MongoDB', ['shack']], ['Eloquent ORM', ['work', 'banktech']],
       ['Mongoose', ['shack']], ['Row-level locking', ['work']],
+      ['Python', []], ['NumPy', []], ['Pandas', []], ['Microsoft Excel', []],
     ],
   },
   {
@@ -271,4 +272,4 @@ export const skillGroups: { title: string; items: [name: string, used: Place[]][
   },
 ];
 
-export const learning = ['Redis', 'Docker', 'Kubernetes', 'Python'];
+export const learning = ['Redis', 'Docker', 'Kubernetes'];

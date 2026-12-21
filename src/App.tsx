@@ -96,7 +96,7 @@ function App() {
 
   const actions: Action[] = [
     ...sections.map(([label, id]) => ({ label, hint: 'Go to section', run: () => goTo(id) })),
-    { label: 'Download resume', hint: 'Word document', run: () => document.getElementById('resume-link')?.click() },
+    { label: 'Download resume', hint: 'PDF', run: () => document.getElementById('resume-link')?.click() },
     { label: 'Copy email address', hint: EMAIL, run: () => { void copyEmail(); } },
     ...scenarios.map((s) => ({ label: s.name, hint: 'Play in the checkout', run: () => play(s.id) })),
     { label: 'GitHub', hint: 'Open profile', run: () => visit(GITHUB) },

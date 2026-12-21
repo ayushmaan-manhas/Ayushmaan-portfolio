@@ -49,7 +49,7 @@ export function SkillExplorer() {
           </div>
         ))}
       </div>
-      <p className="skill-learning"><b>Learning now:</b> hands-on practice with Redis, Docker, Kubernetes and Python.</p>
+      <p className="skill-learning"><b>Learning now:</b> hands-on practice with Redis, Docker and Kubernetes.</p>
     </>
   );
 }

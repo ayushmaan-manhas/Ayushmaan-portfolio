@@ -67,7 +67,7 @@ export function Terminal({ onPlay }: { onPlay: (id: ScenarioId) => void }) {
       case 'skills': return <dl>{skillGroups.map((g) => <div key={g.title}><dt>{g.title}</dt><dd>{g.items.map(([s]) => s).join(', ')}</dd></div>)}<div><dt>Learning now</dt><dd>{learning.join(', ')}</dd></div></dl>;
       case 'education': return <>{education.map((e) => <p key={e.title}><b>{e.title}</b>, {e.years}{'\n'}{e.place}</p>)}</>;
       case 'contact': return <p><a href={`mailto:${EMAIL}`}>{EMAIL}</a>{'\n'}{PHONE_LABEL}{'\n'}<a href={GITHUB} target="_blank" rel="noreferrer">GitHub</a>, <a href={LINKEDIN} target="_blank" rel="noreferrer">LinkedIn</a></p>;
-      case 'resume': download(); return <p>Downloading Ayushmaan_Manhas_Resume.docx</p>;
+      case 'resume': download(); return <p>Downloading Ayushmaan_Manhas_Resume.pdf</p>;
       case 'open':
         if (!Object.hasOwn(links, arg)) return <p className="is-bad">Try open {Object.keys(links).join(', open ')}</p>;
         window.open(links[arg], '_blank', 'noopener');
